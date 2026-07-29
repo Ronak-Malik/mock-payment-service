@@ -17,7 +17,7 @@
                   "type": "object",
                   "properties": {
                     "id": { "type": "integer" },
-                    "name": { "type": "string" }
+                    "fullname": { "type": "string" }
                   }
                 }
               }
