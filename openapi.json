@@ -1,0 +1,19 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Payment Microservice",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "https://retreat-abiding-woozy.ngrok-free.dev/users": {
+      "get": {
+        "summary": "Get a list of users",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        }
+      }
+    }
+  }
+}
