@@ -5,12 +5,23 @@
     "version": "4.0.0"
   },
   "paths": {
-    "https://retreat-abiding-woozy.ngrok-free.dev/users": {
+    "/users": {
       "get": {
         "summary": "Get a list of users",
         "responses": {
           "200": {
-            
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": { "type": "integer" },
+                    "name": { "type": "string" }
+                  }
+                }
+              }
+            }
           }
         }
       }
