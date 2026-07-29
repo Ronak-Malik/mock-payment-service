@@ -1,19 +1,6 @@
 {
-  "openapi": "3.0.0",
-  "info": {
-    "title": "Payment Microservice",
-    "version": "4.0.0"
-  },
-  "paths": {
-    "https://retreat-abiding-woozy.ngrok-free.dev/users": {
-      "get": {
-        "summary": "Get a list of users",
-        "responses": {
-          "200": {
-            
-          }
-        }
-      }
-    }
-  }
+  "path": "/users",
+  "method": "GET",
+  "description": "The Billing Service strictly requires the 'email' field under the /users GET response, but it was removed in the provider schema diff.",
+  "severity": "CRITICAL"
 }
